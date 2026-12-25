@@ -10,6 +10,6 @@ DTSTART;TZID=Asia/Shanghai:20261001T093000
 DTEND;TZID=Asia/Shanghai:20261001T103000
 RRULE:FREQ=MONTHLY;INTERVAL=3
 SUMMARY:AI KB 定期重估：模型强 100 倍这条还成立吗
-DESCRIPTION:范围：LLM Design Patterns 与 Multi-Agent Patterns Handbook。证据收集可下放；移历史区和正典改写必须由强模型或人裁决。执行协议见 QUARTERLY_REEVALUATION_PROTOCOL.md。
+DESCRIPTION:范围：LLM Design Patterns、Multi-Agent Patterns Handbook 与 Agent harness 专题。证据收集可下放；移历史区和正典改写必须由强模型或人裁决。执行协议见 QUARTERLY_REEVALUATION_PROTOCOL.md。
 END:VEVENT
 END:VCALENDAR

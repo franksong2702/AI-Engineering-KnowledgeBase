@@ -50,6 +50,9 @@ tags: [AI工程, KnowledgeBase, 编辑审计, 变更记录]
 - **P2 追加三十二（2026-10-07，v1.0 发布）**：按维护者裁决，依次以 merge commit 合并总编辑 Review 的 PR #3–#8（合并后 main 与 #8 分支内容逐字节一致，main 上 CI 通过），随后更新 README、REPO_STATUS 与 GOVERNANCE_INDEX 的版本状态，创建 `v1.0` tag 与 [GitHub Release](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/releases/tag/v1.0)。待办清单中的"v1.0 tag / GitHub Release"一项已完成并移出。
 - **P2 追加三十三（2026-12-25，非技术读者入口与 Personal Agent 专题）**：按维护者裁决，新增 [[everyday-ai-guide/00_INDEX|不写代码的 AI 入门]]（导读 + 2 页专题 + 1 页带日期快照，不计入十五本书）；教材第 1 章区分裸模型与带工具的产品、模型记忆与产品记忆，并改写计算练习；README、总图、学习路径（新增路径 D）、任务路由与教材 INDEX 接入。未改 Constitution、Laws 与 ADS。文件数 207 → 211。
 
+- **P2 追加三十四（2026-12-25，Agent harness 专题与 2027-Q1 重估报告）**：按维护者同意，季度重估提前启动并把 harness 纳入范围。新增 [[agent-harness-guide/00_INDEX|Agent harness 专题]]（首页 + 3 页正文 + 1 页带日期快照，不计入十五本书）与 [[_governance/reevaluation/REEVALUATION_2027_Q1|2027-Q1 重估报告]]；README、总图、任务路由与治理索引接入。文件数 211 → 217。
+- **P2 追加三十五（2026-12-25，2027-Q1 重估裁决执行）**：维护者裁决"全部按建议改"。两本方法书 12 处补边界或改局部（审查放在关键节点、去掉"10 次工具调用"、多 Agent 用同预算基线、Swarm 三种用法、共享任务板、嵌套派生默认值等）；ADS 新增 PAT-21 子 Agent 委派并接入 SIT-06 / SIT-09，模式卡 20 → 21；季度协议默认范围加入 harness 专题；教材 8.6 与《人机协作》第六章加指引。Constitution、Laws、ADS 反模式检测器与运行时约束未改。
+
 ### 补遗：原误置于待办清单标题下的三条记录
 
 - **P2 追加十（2026-07-09，Laws citation 呈现架构）**：采纳“正文轻量入口 + 集中 citation 文档”的方案，新增 [[laws-of-ai-engineering/00_EXTERNAL-REFERENCES|Laws 外部依据说明]]，并在 11 个 Law family 文件开头加入默认折叠的 `cite` callout。原则：Law 正文不堆 citation；研究型阅读从集中入口进入。
@@ -98,3 +101,6 @@ tags: [AI工程, KnowledgeBase, 编辑审计, 变更记录]
 
 **2026-10-07 补记**
 - [x] 🟡 v1.0 tag / GitHub Release——✅ 已完成（2026-10-07）：见 P2 追加三十二。
+
+**2026-12-25 补记**
+- [x] 🟢 2027-Q1 季度重估（含 Swarm 复看）——✅ 已完成（2026-12-25）：见 P2 追加三十四、三十五。

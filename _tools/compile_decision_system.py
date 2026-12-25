@@ -85,7 +85,7 @@ SPECS: Tuple[ModuleSpec, ...] = (
         dst="patterns.yaml",
         heading=r"^## (PAT-\d{2}) · (.+)$",
         id_prefix="PAT",
-        expected_count=20,
+        expected_count=21,
         required_fields=CARD_FIELDS,
     ),
     ModuleSpec(

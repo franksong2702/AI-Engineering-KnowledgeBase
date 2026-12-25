@@ -37,7 +37,7 @@ class AdsModule:
 
 ADS_MODULES = {
     "SIT": AdsModule("SIT", "agent-decision-system/01_SITUATION-ROUTER", "01_SITUATION-ROUTER.md", 21),
-    "PAT": AdsModule("PAT", "agent-decision-system/02_PATTERN-CARDS", "02_PATTERN-CARDS.md", 20),
+    "PAT": AdsModule("PAT", "agent-decision-system/02_PATTERN-CARDS", "02_PATTERN-CARDS.md", 21),
     "ANTI": AdsModule("ANTI", "agent-decision-system/03_ANTIPATTERN-DETECTORS", "03_ANTIPATTERN-DETECTORS.md", 12),
     "LAW": AdsModule("LAW", "agent-decision-system/04_LAW-INVARIANTS", "04_LAW-INVARIANTS.md", 13),
     "Q": AdsModule("Q", "agent-decision-system/05_EVAL-CHECKLIST", "05_EVAL-CHECKLIST.md", 10),

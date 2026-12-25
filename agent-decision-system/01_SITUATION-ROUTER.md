@@ -69,7 +69,7 @@ tags: [AgentDecisionSystem, 情境路由, 决策]
 - **Situation**: 想把任务拆给多个 Agent 协作。
 - **Diagnosis**: 多 Agent 应被有罪推定。正当理由只有三个：上下文隔离、真并行、权限隔离。
 - **Relevant Laws**: LAW-10(简单优先) · 规模不经济(协调成本超线性)
-- **Recommended Patterns**: 确需拆→PAT-09(Planner-Executor)/PAT-17(Orchestrator-Workers)；否则PAT-16(Routing)或单 Agent
+- **Recommended Patterns**: 只有个别子任务需要隔离/并行/另设权限→PAT-21(子 Agent 委派，先试这个)；整体确需拆→PAT-09(Planner-Executor)/PAT-17(Orchestrator-Workers)；否则PAT-16(Routing)或单 Agent
 - **Avoid**: ANTI-07(多 Agent 过度设计) · ANTI-06(把单体缺陷拆成多体) · 拟人化分工
 - **Evaluation Checklist**: ☐ "压成单 Agent 会更差吗"我答得出吗？☐ 有单 Agent 基线对照证明净增值吗？☐ 砍掉任一 Agent 系统会变差吗？
 > 可直达案例：[[ai-engineering-case-library/03_多Agent系统#Case 21 · 8 个 Agent 做单 Agent 能做的事（深度版）|Case 21 · 8 个 Agent 做单 Agent 能做的事]] · [[ai-engineering-case-library/03_多Agent系统#Case 22 · Agent 间传完整对话历史导致爆炸|Case 22 · Agent 间传完整对话历史导致爆炸]] · [[ai-engineering-case-library/03_多Agent系统#Case 30 · 多 Agent 掩盖了单体的根本缺陷|Case 30 · 多 Agent 掩盖了单体的根本缺陷]]
@@ -99,7 +99,7 @@ tags: [AgentDecisionSystem, 情境路由, 决策]
 - **Situation**: 任务很长、对话很多轮、上下文接近或超出窗口。
 - **Diagnosis**: 上下文是稀缺资源。膨胀导致信噪比下降、成本上升、决策腐烂。
 - **Relevant Laws**: LAW-07(上下文即状态) · 信噪比 · 有效注意力有限 · LAW-06(恢复优于预防)
-- **Recommended Patterns**: PAT-11(Context Compression——压缩为状态摘要) · PAT-12(Memory Retrieval——外置+检索) · 状态检查点(断点续跑) · 子 Agent 上下文隔离
+- **Recommended Patterns**: PAT-11(Context Compression——压缩为状态摘要) · PAT-12(Memory Retrieval——外置+检索) · 状态检查点(断点续跑) · PAT-21(子 Agent 委派——隔离探查噪声)
 - **Avoid**: ANTI-08(记忆倾倒/上下文污染) · 无限历史 · 无检查点
 - **Evaluation Checklist**: ☐ 上下文里每段对当前决策都相关吗？☐ 关键信息在开头/结尾而非中段吗？☐ 中断能从检查点恢复吗？
 > 可直达案例：[[ai-engineering-case-library/08_记忆与上下文#Case 71 · 全量历史塞满上下文淹没关键信息|Case 71 · 全量历史塞满上下文淹没关键信息]] · [[ai-engineering-case-library/08_记忆与上下文#Case 73 · 长任务上下文腐烂决策变差（深度版）|Case 73 · 长任务上下文腐烂决策变差]] · [[ai-engineering-case-library/07_成本与性能#Case 64 · 上下文无限增长越来越贵（深度版）|Case 64 · 上下文无限增长越来越贵]]
