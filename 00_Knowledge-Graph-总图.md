@@ -8,7 +8,7 @@ tags: [AI工程, 知识图谱, 统一框架, 总编辑]
 
 # 《AI Engineering Knowledge Graph》总图
 
-> 这是整套 AI Engineering 知识库的总编辑视图。**十五本书**（原九本核心 + 审计后补齐的六本：数据、模型定制、人机协作、生产系统、人机交互、多模态）、217 个文件、约 400 个知识单元，被统一成一个理论框架、一张知识地图、一条学习路径和一张使用路由。
+> 这是整套 AI Engineering 知识库的总编辑视图。**十五本书**（原九本核心 + 审计后补齐的六本：数据、模型定制、人机协作、生产系统、人机交互、多模态）、228 个文件、约 400 个知识单元，被统一成一个理论框架、一张知识地图、一条学习路径和一张使用路由。
 > 四份总编辑文档：本篇（统一框架与地图）· [编辑审计（重复/矛盾/缺失/层级）](01_编辑审计.md) · [概念依赖·学习路径·未来扩展](02_学习路径与未来扩展.md) · [使用路径与任务路由](03_使用路径与任务路由.md)
 
 ## 知识库全景
@@ -31,7 +31,7 @@ tags: [AI工程, 知识图谱, 统一框架, 总编辑]
 | 14 | [Human-AI Interaction Design](human-ai-interaction-design/00_INDEX.md) | 人机交互界面设计（补 M5） | 方法+原则 | 6 章 |
 | 15 | [Multimodal Systems](multimodal-systems/00_INDEX.md) | 多模态系统工程（补 M3） | 方法+原则 | 6 章 |
 
-（说明：**1–9 是原始核心九本，10–15 是[编辑审计](01_编辑审计.md)之后补齐的六本（数据、模型定制、人机协作、生产系统、人机交互、多模态）。** 各书正文里的"第八本/第九本/前九本"指的是它写作时的历史位置，均为当时事实；本图谱描述的是知识库当前总量——十五本，另有案例库、Agent 决策系统、[不写代码的 AI 入门](everyday-ai-guide/00_INDEX.md)与[Agent harness 专题](agent-harness-guide/00_INDEX.md)四个非书目模块。另：用户曾提到的"Principles"不是独立的一本，而是散布在 Foundation 第 4 章、Laws、Design Patterns 中的设计原则，见审计。）
+（说明：**1–9 是原始核心九本，10–15 是[编辑审计](01_编辑审计.md)之后补齐的六本（数据、模型定制、人机协作、生产系统、人机交互、多模态）。** 各书正文里的"第八本/第九本/前九本"指的是它写作时的历史位置，均为当时事实；本图谱描述的是知识库当前总量——十五本，另有案例库、Agent 决策系统、[不写代码的 AI 入门](everyday-ai-guide/00_INDEX.md)、[Personal Agent 专题](personal-agent-guide/00_INDEX.md)与[Agent harness 专题](agent-harness-guide/00_INDEX.md)五个非书目模块。另：用户曾提到的"Principles"不是独立的一本，而是散布在 Foundation 第 4 章、Laws、Design Patterns 中的设计原则，见审计。）
 
 （Law System 说明：这里的 `Laws` 指 [Law System / 约束库](laws-of-ai-engineering/00_INDEX.md)，不是把 102 条都视为同等全局公理。全局入口层优先看 [Core Laws](laws-of-ai-engineering/00_CORE-LAWS.md)、[Law Relation Graph](laws-of-ai-engineering/00_LAW-RELATION-GRAPH.md) 与 [Reference Policy](laws-of-ai-engineering/00_REFERENCE-POLICY.md)；A/B 级 Law 只在 family 或场景中引用。）
 

@@ -104,3 +104,5 @@ OpenClaw、Hermes 这类开源工具让你有更多控制权，也把安全工�
 
 > [!warning] 这一页的边界
 > 这里讲的是降低风险，不是保证安全。涉及公司数据、病历或他人信息时，先遵守所在单位的规定和当地法律。
+
+接着读：[Personal Agent 专题](../personal-agent-guide/00_INDEX.md)，从[要不要用，怎样选](../personal-agent-guide/01_要不要用怎样选.md)开始。
