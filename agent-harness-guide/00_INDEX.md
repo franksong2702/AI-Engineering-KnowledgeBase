@@ -46,6 +46,7 @@ tags: [Agent, Harness, Skills, Hooks, 权限, 上下文工程]
 | 想弄懂 Claude Code、Codex、OpenClaw 这类产品的共同结构 | 第 1 页 |
 | 写了规则，Agent 不听 | 第 2 页 |
 | 配置越堆越多，效果没变好 | 第 3 页 |
+| 在做会主动运行、会花钱、会和别人往来的个人助理 | [Personal Agent 专题](../personal-agent-guide/00_INDEX.md)第 6–9 页 |
 | 不写代码，只想安全地用 Agent | [安全使用 Personal Agent](../everyday-ai-guide/02_安全使用PersonalAgent.md) |
 
 ## 和库里其他内容的关系
