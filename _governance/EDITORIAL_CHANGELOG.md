@@ -48,6 +48,7 @@ tags: [AI工程, KnowledgeBase, 编辑审计, 变更记录]
 - **P2 追加三十一（2026-10-07，治理材料瘦身）**：①编辑审计拆分：原始审计（重复/矛盾/缺失/层级）原样保留；30 条修复记录与全部已完成待办原文迁至本页；待办清单标题不变（6 处外部锚点仍有效），只放未完成项，并补入总编辑 Review 尚未执行的 10 条建议（待裁决）。编辑审计从 260 行降到约 210 行，其中活队列约 30 行。②`_tools/validation_*.log` 65 个文件（约 304K）移出工作树并加入 `.gitignore`，历史可从 git 取回；验证证据改写在 PR 描述里。③README 首屏去掉内部治理用语，版本状态与 Laws 核验进度移到"维护与贡献"。④术语检查豁免表随文件拆分更新（19 + 12）。全库文件数 206 → 207。
 
 - **P2 追加三十二（2026-10-07，v1.0 发布）**：按维护者裁决，依次以 merge commit 合并总编辑 Review 的 PR #3–#8（合并后 main 与 #8 分支内容逐字节一致，main 上 CI 通过），随后更新 README、REPO_STATUS 与 GOVERNANCE_INDEX 的版本状态，创建 `v1.0` tag 与 [GitHub Release](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/releases/tag/v1.0)。待办清单中的"v1.0 tag / GitHub Release"一项已完成并移出。
+- **P2 追加三十三（2026-12-25，非技术读者入口与 Personal Agent 专题）**：按维护者裁决，新增 [[everyday-ai-guide/00_INDEX|不写代码的 AI 入门]]（导读 + 2 页专题 + 1 页带日期快照，不计入十五本书）；教材第 1 章区分裸模型与带工具的产品、模型记忆与产品记忆，并改写计算练习；README、总图、学习路径（新增路径 D）、任务路由与教材 INDEX 接入。未改 Constitution、Laws 与 ADS。文件数 207 → 211。
 
 ### 补遗：原误置于待办清单标题下的三条记录
 

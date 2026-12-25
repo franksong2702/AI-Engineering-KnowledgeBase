@@ -2,7 +2,7 @@
 
 > 一套以“**用不可靠的概率部件构造可靠系统**”为主线的中文 AI Engineering 知识库。
 >
-> 十五本书（核心九本 + 补充六本）+ Case Library + Agent Decision System + 知识图谱，207 个文件。主要语言：简体中文。
+> 十五本书（核心九本 + 补充六本）+ Case Library + Agent Decision System + 知识图谱，211 个文件。主要语言：简体中文。
 
 [![KB Health Check](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/actions/workflows/kb-health-check.yml/badge.svg)](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/actions/workflows/kb-health-check.yml)
 
@@ -11,6 +11,8 @@
 
 | 你是谁 / 你要做什么 | 建议从这里开始 |
 |---|---|
+| 高中生、大学生或没有技术基础，不打算写代码 | [不写代码的 AI 入门](everyday-ai-guide/00_INDEX.md) |
+| 想了解或正在用 Personal Agent（个人智能体） | [认识 Personal Agent](everyday-ai-guide/01_认识PersonalAgent.md) → [安全使用](everyday-ai-guide/02_安全使用PersonalAgent.md) |
 | 第一次系统学习 AI Agent | [《从零到 Agent 专家》](textbook-zero-to-agent/00_INDEX.md) |
 | 有工程经验，想先建立整体框架 | [Constitution](The-Constitution-of-AI-Engineering.md) → [Foundation](foundation-of-ai-engineering/00_INDEX.md) → [Laws](laws-of-ai-engineering/00_INDEX.md) |
 | 只有 20 页时间 | [《The Constitution of AI Engineering》](The-Constitution-of-AI-Engineering.md) |
@@ -49,6 +51,11 @@
 | 13 | [AI Systems in Production](ai-systems-in-production/00_INDEX.md) | Serving、可观测性、发布、成本与故障治理 |
 | 14 | [Human-AI Interaction Design](human-ai-interaction-design/00_INDEX.md) | 如何把协作政策实现成可理解、可控制的界面 |
 | 15 | [Multimodal Systems](multimodal-systems/00_INDEX.md) | 图像、语音、视频带来的感知、证据与安全问题 |
+
+## 面向所有人的入门导读
+
+- [不写代码的 AI 入门](everyday-ai-guide/00_INDEX.md)：给高中生、大学生和非技术读者的五步路线，含 Personal Agent 专题。它不计入十五本书。
+- [Personal Agent 现状快照](everyday-ai-guide/03_PersonalAgent现状快照_2026-12.md)：带日期的产品资料，过期后只作历史参考。
 
 ## 应用层与机器层
 
