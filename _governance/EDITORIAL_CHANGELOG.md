@@ -50,6 +50,8 @@ tags: [AI工程, KnowledgeBase, 编辑审计, 变更记录]
 - **P2 追加三十二（2026-10-07，v1.0 发布）**：按维护者裁决，依次以 merge commit 合并总编辑 Review 的 PR #3–#8（合并后 main 与 #8 分支内容逐字节一致，main 上 CI 通过），随后更新 README、REPO_STATUS 与 GOVERNANCE_INDEX 的版本状态，创建 `v1.0` tag 与 [GitHub Release](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/releases/tag/v1.0)。待办清单中的"v1.0 tag / GitHub Release"一项已完成并移出。
 - **P2 追加三十三（2026-12-25，非技术读者入口与 Personal Agent 专题）**：按维护者裁决，新增 [[everyday-ai-guide/00_INDEX|不写代码的 AI 入门]]（导读 + 2 页专题 + 1 页带日期快照，不计入十五本书）；教材第 1 章区分裸模型与带工具的产品、模型记忆与产品记忆，并改写计算练习；README、总图、学习路径（新增路径 D）、任务路由与教材 INDEX 接入。未改 Constitution、Laws 与 ADS。文件数 207 → 211。
 
+- **P2 追加三十四（2026-12-25，Agent harness 专题与 2027-Q1 重估报告）**：按维护者同意，季度重估提前启动并把 harness 纳入范围。新增 [[agent-harness-guide/00_INDEX|Agent harness 专题]]（首页 + 3 页正文 + 1 页带日期快照，不计入十五本书）与 [[_governance/reevaluation/REEVALUATION_2027_Q1|2027-Q1 重估报告]]；README、总图、任务路由与治理索引接入。报告只给建议，两本方法书、Constitution、Laws 与 ADS 均未改。文件数 211 → 217。
+
 ### 补遗：原误置于待办清单标题下的三条记录
 
 - **P2 追加十（2026-07-09，Laws citation 呈现架构）**：采纳“正文轻量入口 + 集中 citation 文档”的方案，新增 [[laws-of-ai-engineering/00_EXTERNAL-REFERENCES|Laws 外部依据说明]]，并在 11 个 Law family 文件开头加入默认折叠的 `cite` callout。原则：Law 正文不堆 citation；研究型阅读从集中入口进入。

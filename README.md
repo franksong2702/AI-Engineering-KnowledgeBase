@@ -2,7 +2,7 @@
 
 > 一套以“**用不可靠的概率部件构造可靠系统**”为主线的中文 AI Engineering 知识库。
 >
-> 十五本书（核心九本 + 补充六本）+ Case Library + Agent Decision System + 知识图谱，211 个文件。主要语言：简体中文。
+> 十五本书（核心九本 + 补充六本）+ Case Library + Agent Decision System + 知识图谱，217 个文件。主要语言：简体中文。
 
 [![KB Health Check](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/actions/workflows/kb-health-check.yml/badge.svg)](https://github.com/franksong2702/AI-Engineering-KnowledgeBase/actions/workflows/kb-health-check.yml)
 
@@ -15,6 +15,7 @@
 | 想了解或正在用 Personal Agent（个人智能体） | [认识 Personal Agent](everyday-ai-guide/01_认识PersonalAgent.md) → [安全使用](everyday-ai-guide/02_安全使用PersonalAgent.md) |
 | 第一次系统学习 AI Agent | [《从零到 Agent 专家》](textbook-zero-to-agent/00_INDEX.md) |
 | 有工程经验，想先建立整体框架 | [Constitution](The-Constitution-of-AI-Engineering.md) → [Foundation](foundation-of-ai-engineering/00_INDEX.md) → [Laws](laws-of-ai-engineering/00_INDEX.md) |
+| 正在用或搭建 Agent，想弄懂模型之外的那套系统 | [Agent harness 专题](agent-harness-guide/00_INDEX.md) |
 | 只有 20 页时间 | [《The Constitution of AI Engineering》](The-Constitution-of-AI-Engineering.md) |
 | 已经有具体任务或系统问题 | [使用路径与任务路由](03_使用路径与任务路由.md) |
 | 想直接看真实案例 | [AI Engineering Case Library](ai-engineering-case-library/00_INDEX.md) |
@@ -56,6 +57,11 @@
 
 - [不写代码的 AI 入门](everyday-ai-guide/00_INDEX.md)：给高中生、大学生和非技术读者的五步路线，含 Personal Agent 专题。它不计入十五本书。
 - [Personal Agent 现状快照](everyday-ai-guide/03_PersonalAgent现状快照_2026-12.md)：带日期的产品资料，过期后只作历史参考。
+
+## 工程专题
+
+- [Agent harness 专题](agent-harness-guide/00_INDEX.md)：七个部件、规则该放在哪一层、怎样搭建与瘦身。它不计入十五本书。
+- [Harness 现状快照](agent-harness-guide/04_Harness现状快照_2026-12.md)：带日期的产品与研究资料，过期后只作历史参考。
 
 ## 应用层与机器层
 
