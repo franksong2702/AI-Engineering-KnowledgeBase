@@ -4,14 +4,14 @@ abstraction_layer: 运营机制（定期重估报告）
 date: 2026-12-25
 course: ai-engineering-knowledge-base
 quarter: 2027-Q1
-status: draft-for-human-or-strong-model-review
+status: adjudicated-and-executed
 tags: [AI工程, 定期重估, 方法层, Harness]
 ---
 
 # 2027-Q1 方法层季度重估
 
 > 按 [[QUARTERLY_REEVALUATION_PROTOCOL|季度定期重估协议]] 执行的第二次季度重估。计划日期 2027-01-01，经维护者同意提前到 2026-12-25，并把 Agent harness 纳入本轮范围。
-> 本报告只给出**裁决建议**。`BOUNDARY / ESCALATE` 经维护者确认前，不改正文，本轮也不算完成。
+> 下面的明细是裁决前的**建议**，保留原文；维护者已于 2026-12-25 裁决，执行情况见文末"裁决记录"。
 
 ## 本轮范围
 
@@ -103,8 +103,17 @@ tags: [AI工程, 定期重估, 方法层, Harness]
 
 ## 裁决记录
 
-待维护者裁决。
+2026-12-25，维护者裁决：**全部按建议执行**。
+
+| 项 | 执行 |
+|---|---|
+| B1–B12 | 已执行：两本方法书共 12 处，原有模式全部保留 |
+| ESCALATE-1 ADS 子 Agent 委派 | 已执行：新增 [[agent-decision-system/02_PATTERN-CARDS#PAT-21 · Sub-Agent Delegation（子 Agent 委派）\|PAT-21]]，接入 SIT-06、SIT-09 与快速索引，重新生成 YAML；两个检查脚本的预期卡片数同步为 21 |
+| ESCALATE-2 季度协议范围 | 已执行：默认范围加入 harness 专题 3 页正文，快照按 `review_by` 复核；维护手册与日历样例同步 |
+| ESCALATE-3 旧正文指向 harness 专题 | 已执行：教材 8.6 节加一段 Skills 与 hooks，《人机协作》第六章加一个链接 |
+
+**本轮重估完成**（2026-12-25）。下一轮为 2027-Q2。
 
 ## 不改动声明
 
-本报告只是季度重估建议。截至成文，两本方法书、ADS、Laws 与宪法均未改动。
+裁决前没有改动任何正文。裁决后的改动只限上表所列；Laws、宪法、ADS 反模式检测器与运行时约束均未改动。

@@ -9,7 +9,7 @@ tags: [AgentDecisionSystem, 模式卡, Patterns]
 
 # Agent Decision System · 模式操作卡（02_PATTERN-CARDS）
 
-> 20 个"该做什么"的可调用卡片。每张 7 字段。引用：LAW-xx→[[04_LAW-INVARIANTS]]，ANTI-xx→[[03_ANTIPATTERN-DETECTORS]]。深度→[[llm-design-patterns/00_INDEX|Design Patterns]] / [[multi-agent-patterns-handbook/00_INDEX|Multi-Agent]]。
+> 21 个"该做什么"的可调用卡片。每张 7 字段。引用：LAW-xx→[[04_LAW-INVARIANTS]]，ANTI-xx→[[03_ANTIPATTERN-DETECTORS]]。深度→[[llm-design-patterns/00_INDEX|Design Patterns]] / [[multi-agent-patterns-handbook/00_INDEX|Multi-Agent]]。
 
 ---
 
@@ -195,6 +195,17 @@ tags: [AgentDecisionSystem, 模式卡, Patterns]
 
 > 2026-10-07 改写：原卡为 Tree Search / Tree-of-Thoughts。提示层 ToT(LLM 自生成、自评估、自回溯)已在 2026-Q4 季度重估中移入 [[llm-design-patterns/06_历史模式|LDP 历史模式]],本卡保留其中仍然有效的部分——以外部验证器为评估器的搜索。ID 不变。
 
+## PAT-21 · Sub-Agent Delegation（子 Agent 委派）
+- **When to use**: 单 Agent 基本够用,但某个子任务过程噪声大而结论短、可独立并行探查,或需要更窄的权限/不同模型时:主 Agent 在循环中临时派生子 Agent,只收回结论与证据位置。
+- **When not to use**: 写不出自包含任务书或说不清交付格式;子任务很小,自己做更快;子任务与主线强耦合、需要频繁来回;只想靠"换个角色"提高质量。
+- **Decision criteria**: 能用一段自包含任务书说清目标、范围、交付格式和预算吗?结论能被主 Agent 抽查吗?两个都是→可派;否则主 Agent 自己做。
+- **Related concepts**: PAT-17(Orchestrator-Workers) · PAT-11(Context Compression) · LAW-07(上下文即状态) · LAW-10(简单优先) · SIT-06 · SIT-09
+- **Common mistakes**: 把委派写成每次必做,导致重复探查;任务书写"如前所述";子 Agent 没查清却交回合理结论,主 Agent 直接采信;沿用产品默认的嵌套层数,不设总数上限。
+- **Recommended actions**: 任务书写明目标/已知信息/不要做什么/交付格式/预算;只给最小工具集;要求返回结论+置信度+证据位置+未查清部分;显式限制层数、并行数与总成本;主 Agent 按证据位置核实关键结论。
+- **Example reasoning path**: 处境=修重复扣款 bug,要翻大量代码和日志 → 过程噪声大、结论短 → 派3个只读子 Agent 分别查调用点、近期提交、日志模式 → 只收回带文件行号的结论 → 主 Agent 打开原处核实后修改并跑测试。
+
+> 2026-12-25 新增：依据 2027-Q1 季度重估裁决。完整定义见 [[multi-agent-patterns-handbook/16_子Agent委派SubAgent|Multi-Agent 手册模式 16]]。
+
 ---
 
 ## 快速索引（按处境反查模式）
@@ -205,6 +216,6 @@ tags: [AgentDecisionSystem, 模式卡, Patterns]
 | 需外部知识/能力 | PAT-03, PAT-04 |
 | 要提质/把关 | PAT-05, PAT-06, PAT-14(高风险) |
 | 输出给机器 | PAT-07 |
-| 组织多次调用 | PAT-08, PAT-16, PAT-09, PAT-17, PAT-13 |
-| 长任务/记忆 | PAT-11, PAT-12 |
+| 组织多次调用 | PAT-08, PAT-16, PAT-21(单 Agent 够用但子任务噪声大), PAT-09, PAT-17, PAT-13 |
+| 长任务/记忆 | PAT-11, PAT-12, PAT-21 |
 | 安全/不可逆 | PAT-15, PAT-18, PAT-19 |

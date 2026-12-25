@@ -185,7 +185,7 @@ _tools/com.xuefusong.ai-kb-health-check.plist.example
 - **每次改动后**：跑 `kb_health_check.py`。
 - **改 agent-decision-system 后**：跑 `compile_decision_system.py` + `kb_health_check.py`。
 - **每周**：只跑体检，确认结构未腐坏。
-- **每季度**：按 [季度定期重估协议](QUARTERLY_REEVALUATION_PROTOCOL.md) 扫描方法层两本书，问题是“模型强 100 倍这条还成立吗”；是否移入历史区必须由强模型或人裁决。
+- **每季度**：按 [季度定期重估协议](QUARTERLY_REEVALUATION_PROTOCOL.md) 扫描方法层两本书和 Agent harness 专题，问题是“模型强 100 倍这条还成立吗”；是否移入历史区必须由强模型或人裁决。
 
 ## 可选：季度定期重估日历样例
 

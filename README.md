@@ -66,7 +66,7 @@
 ## 应用层与机器层
 
 - [AI Engineering Case Library](ai-engineering-case-library/00_INDEX.md)：108 个典型案例，其中 20 个是深度样板。
-- [Agent Decision System](agent-decision-system/00_PROTOCOL.md)：21 个情境路由、20 张模式卡、12 个反模式检测器、13 条运行时约束和 10 问评价清单。
+- [Agent Decision System](agent-decision-system/00_PROTOCOL.md)：21 个情境路由、21 张模式卡、12 个反模式检测器、13 条运行时约束和 10 问评价清单。
 
 ## Law System 使用口径
 

@@ -14,7 +14,9 @@ tags: [MultiAgent, 架构模式, Agent, 手册索引]
 
 > [!warning] 读本手册前的强声明（有罪推定原则）
 > **本手册教的是"当你确实需要多 Agent 时怎么做对"，不是"鼓励你用多 Agent"。** 多 Agent 应被有罪推定——它必须证明自己的存在合理，否则默认是过度设计（见 [Foundation](../foundation-of-ai-engineering/00_INDEX.md) 的"简单优先"、[Anti-Patterns](../ai-engineering-anti-patterns/00_INDEX.md) 的多 Agent 反模式类）。
-> 动手前先过一道检验：**"如果把它压成一个设计良好的单 Agent，会更差吗？"** 答不出多 Agent 具体好在哪（且能用单 Agent 基线对照证明），就别用。真正的正当理由只有三个——上下文隔离、真并行、权限隔离。带着这个怀疑读下面每一个模式。
+> 动手前先过一道检验：**"如果把它压成一个设计良好的单 Agent，会更差吗？"** 答不出多 Agent 具体好在哪（且能用单 Agent 基线对照证明），就别用。真正的正当理由只有三个——上下文隔离、真并行、权限隔离。
+> **基线要公平**（2027-Q1 重估补充）：单 Agent 要用**同样的总预算**，并包含"状态写到外面、分段重开"的版本；同时报告质量、花费和耗时。拿多花几倍 token 的团队去赢只跑一次的单 Agent，证明不了什么。
+> 带着这个怀疑读下面每一个模式。
 
 ## 模式地图（按家族分类）
 
@@ -34,7 +36,7 @@ tags: [MultiAgent, 架构模式, Agent, 手册索引]
 | | [11_委员会Committee](11_委员会Committee.md) | 多视角审议 + 主席综合（含辩论变体） |
 | | [12_投票Voting](12_投票Voting.md) | 独立多答 + 机械聚合 |
 | | [13_红蓝对抗RedBlueTeam](13_红蓝对抗RedBlueTeam.md) | 攻击者与防御者的军备循环 |
-| **涌现协调型**（无中心协作） | [14_群体Swarm](14_群体Swarm.md) | 简单个体 + 局部规则 → 涌现 |
+| **涌现协调型**（无中心协作） | [14_群体Swarm](14_群体Swarm.md) | 简单个体 + 局部规则 → 涌现；另辨析业内所说的 agent swarm |
 | | [15_黑板Blackboard](15_黑板Blackboard.md) | 共享工作区，专家机会主义贡献 |
 
 ## 选型决策树
@@ -53,7 +55,7 @@ tags: [MultiAgent, 架构模式, Agent, 手册索引]
      ├── 有客观判据（测试/规则）→ Reflection（用真实反馈）+ Judge 闸门
      ├── 主观高风险判断 → Committee / Voting（独立性优先）
      └── 安全鲁棒性 → Red/Blue Team
-探索型开放问题（罕见）→ Swarm / Blackboard
+探索面很大、可独立拆分、有客观验收，且时间比花费重要 → 自组织团队（见 Swarm / Blackboard）
 单 Agent 基本够用，只是某些子任务过程噪声大 / 可并行 / 需另设权限 → 子 Agent 委派（最常见的"轻量多 Agent"）
 ```
 
@@ -70,7 +72,7 @@ tags: [MultiAgent, 架构模式, Agent, 手册索引]
 ## 组合原则
 
 模式是积木不是选择题，生产系统几乎都是组合体。常见配方：
-- Planner-Executor 为骨架 + 每个 Executor 内嵌 Reflection + 出口加 Judge 闸门
+- Planner-Executor 为骨架 + Executor 用客观检查自验 + 关键节点（如出口）再加 Judge 闸门
 - Dynamic Routing 前置分诊 + 各分支是独立 Pipeline
 - MapReduce 的 reduce 阶段用 Committee 防止单点综合偏差
 - Red/Blue 作为任何系统上线前的外挂检查层
@@ -88,4 +90,4 @@ tags: [MultiAgent, 架构模式, Agent, 手册索引]
 | Reflection / Judge | 2-4× | 中高 | 生产级 |
 | Voting / Committee / MoE | 3-10× | 中 | 成熟 |
 | Red/Blue | 5-15× | 中 | 成熟（安全域） |
-| Swarm / Blackboard | 5-20× | 低 | 实验性 |
+| Swarm / Blackboard | 5-20× | 低 | 实验性（已有公开的大规模实验，优势主要在速度） |

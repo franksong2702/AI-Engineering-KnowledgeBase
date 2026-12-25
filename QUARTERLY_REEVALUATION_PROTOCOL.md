@@ -24,12 +24,15 @@ AI Engineering 知识库里有两类知识：
 
 ## 2. 重估范围
 
-默认范围只包括两本方法层书：
+默认范围包括两本方法层书，以及 Agent harness 专题的 3 页正文（2027-Q1 裁决加入）：
 
 - [《LLM Design Patterns》](llm-design-patterns/00_INDEX.md)
 - [《Multi-Agent Patterns Handbook》](multi-agent-patterns-handbook/00_INDEX.md)
+- [Agent harness 专题](agent-harness-guide/00_INDEX.md)：七个部件、把规则放对地方、搭建与瘦身
 
 不默认扫描：
+
+- 带日期的快照页：按各自的 `review_by` 复核，不等季度。
 
 - [宪法](The-Constitution-of-AI-Engineering.md)：除非强模型或人明确提出 v2 立项。
 - [Laws](laws-of-ai-engineering/00_INDEX.md)：Laws 是规律层，不按季度轻易改写。
@@ -58,9 +61,10 @@ cd /path/to/AI-Engineering-KnowledgeBase   # 换成你本机的仓库根目录
 python3 _tools/kb_health_check.py
 ```
 
-2. 读取两本方法层书的 INDEX 与目录页：
+2. 读取默认范围的 INDEX 与目录页：
    - `llm-design-patterns/00_INDEX.md`
    - `multi-agent-patterns-handbook/00_INDEX.md`
+   - `agent-harness-guide/00_INDEX.md`
 
 3. 对每个 pattern / 方法条目问四个问题：
    - 如果模型推理能力强 100 倍，这条还成立吗？
@@ -108,6 +112,7 @@ tags: [AI工程, 定期重估, 方法层]
 
 - [LLM Design Patterns](llm-design-patterns/00_INDEX.md)
 - [Multi-Agent Patterns Handbook](multi-agent-patterns-handbook/00_INDEX.md)
+- [Agent harness 专题](agent-harness-guide/00_INDEX.md)
 
 ## 结论摘要
 
