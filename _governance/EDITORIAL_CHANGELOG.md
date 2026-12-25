@@ -52,6 +52,7 @@ tags: [AI工程, KnowledgeBase, 编辑审计, 变更记录]
 
 - **P2 追加三十四（2026-12-25，Agent harness 专题与 2027-Q1 重估报告）**：按维护者同意，季度重估提前启动并把 harness 纳入范围。新增 [[agent-harness-guide/00_INDEX|Agent harness 专题]]（首页 + 3 页正文 + 1 页带日期快照，不计入十五本书）与 [[_governance/reevaluation/REEVALUATION_2027_Q1|2027-Q1 重估报告]]；README、总图、任务路由与治理索引接入。文件数 211 → 217。
 - **P2 追加三十五（2026-12-25，2027-Q1 重估裁决执行）**：维护者裁决"全部按建议改"。两本方法书 12 处补边界或改局部（审查放在关键节点、去掉"10 次工具调用"、多 Agent 用同预算基线、Swarm 三种用法、共享任务板、嵌套派生默认值等）；ADS 新增 PAT-21 子 Agent 委派并接入 SIT-06 / SIT-09，模式卡 20 → 21；季度协议默认范围加入 harness 专题；教材 8.6 与《人机协作》第六章加指引。Constitution、Laws、ADS 反模式检测器与运行时约束未改。
+- **P2 追加三十六（2026-12-25，快照补漏）**：[[everyday-ai-guide/03_PersonalAgent现状快照_2026-12|Personal Agent 现状快照]]补入 Claude Duet 与 Grok Bot，并注明不是完整名单。
 
 ### 补遗：原误置于待办清单标题下的三条记录
 
